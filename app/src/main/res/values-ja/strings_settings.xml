@@ -41,6 +41,10 @@
     <string name="permissions_folders_remove">削除</string>
     <string name="permissions_folders_cant_keep">android の制限により、このフォルダは追加できませんでした</string>
     <string name="permissions_folders_no_picker">このスマートフォンにはフォルダ選択画面がありません</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">すべてのファイル</string>
+    <string name="permissions_all_files_uses">上のフォルダだけでなく、スマホのストレージ全体 · 「ファイル」、linux のエージェントとスクリプト</string>
     <string name="permissions_note">ここにあるものは、ウィジェットとエージェントが利用できます。スイッチを管理しているのは android です。オンにすると許可を求める画面が出て、オフにすると android の設定が開きます</string>
     <string name="permissions_on">オン · %1$s</string>
     <string name="permissions_off">オフ · %1$s</string>

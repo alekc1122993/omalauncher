@@ -49,6 +49,10 @@
     <string name="permissions_folders_remove">gỡ</string>
     <string name="permissions_folders_cant_keep">android không cho launcher giữ thư mục đó</string>
     <string name="permissions_folders_no_picker">điện thoại này không có trình chọn thư mục</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">tất cả tệp</string>
+    <string name="permissions_all_files_uses">toàn bộ bộ nhớ điện thoại, không chỉ các thư mục ở trên · Tệp, và tác nhân và script trong linux</string>
     <string name="permissions_note">tiện ích và tác nhân có thể dùng mọi thứ ở đây. android giữ các công tắc: bật sẽ hỏi, tắt sẽ mở cài đặt android cho quyền đó</string>
     <!-- %1$s is what uses the permission, like "the prompt bar's mic". -->
     <string name="permissions_on">bật · %1$s</string>

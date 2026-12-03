@@ -43,6 +43,10 @@
     <string name="permissions_folders_remove">remover</string>
     <string name="permissions_folders_cant_keep">o android não deixou o launcher manter essa pasta</string>
     <string name="permissions_folders_no_picker">este telefone não tem seletor de pastas</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">todos os arquivos</string>
+    <string name="permissions_all_files_uses">todo o armazenamento do telefone, não só as pastas acima · Arquivos, e agentes e scripts no linux</string>
     <string name="permissions_note">widgets e agentes podem usar tudo o que estiver ativado aqui. os botões ficam no android: ativar pede a permissão, desativar abre as configurações do android para ela</string>
     <string name="permissions_on">ativada · %1$s</string>
     <string name="permissions_off">desativada · %1$s</string>

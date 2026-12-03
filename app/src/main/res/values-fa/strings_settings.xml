@@ -50,6 +50,10 @@
     <string name="permissions_folders_remove">برداشتن</string>
     <string name="permissions_folders_cant_keep">لانچر نتوانست این پوشه را نگه دارد: android اجازه نداد</string>
     <string name="permissions_folders_no_picker">این تلفن انتخابگر پوشه ندارد</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">همهٔ فایل‌ها</string>
+    <string name="permissions_all_files_uses">تمام حافظهٔ گوشی، نه فقط پوشه‌های بالا · «فایل‌ها»، و عامل‌ها و اسکریپت‌ها در linux</string>
     <string name="permissions_note">ابزارک‌ها و عامل‌ها می‌توانند از هرچه اینجا روشن است استفاده کنند. این کلیدها در اختیار android است: برای روشن کردن از شما پرسیده می‌شود و خاموش کردن، تنظیمات android را برای آن باز می‌کند</string>
     <!-- %1$s is what uses the permission, like "the prompt bar's mic". -->
     <string name="permissions_on">روشن · ⁨%1$s⁩</string>

@@ -46,6 +46,10 @@
     <string name="permissions_folders_remove">entfernen</string>
     <string name="permissions_folders_cant_keep">android hat dem launcher den ordner nicht überlassen</string>
     <string name="permissions_folders_no_picker">dieses smartphone hat keine ordnerauswahl</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">alle dateien</string>
+    <string name="permissions_all_files_uses">der ganze speicher des telefons, nicht nur die ordner oben · Dateien, und agenten und skripte in linux</string>
     <string name="permissions_note">widgets und agenten können alles nutzen, was hier an ist. die schalter hat android: einschalten fragt nach, ausschalten öffnet die android-einstellungen dazu</string>
     <string name="permissions_on">an · %1$s</string>
     <string name="permissions_off">aus · %1$s</string>

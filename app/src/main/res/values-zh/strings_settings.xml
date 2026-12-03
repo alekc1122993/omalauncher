@@ -41,6 +41,10 @@
     <string name="permissions_folders_remove">移除</string>
     <string name="permissions_folders_cant_keep">Android 不允许启动器保留该文件夹</string>
     <string name="permissions_folders_no_picker">这部手机没有文件夹选择器</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">所有文件</string>
+    <string name="permissions_all_files_uses">手机的整个存储空间，而不只是上面的文件夹 · “文件”，以及 linux 中的智能体和脚本</string>
     <string name="permissions_note">这里开启的权限，小组件和智能体都可以使用。开关由 android 掌管：开启时会请求授权，关闭时打开 android 设置中的对应页面</string>
     <string name="permissions_on">已开启 · %1$s</string>
     <string name="permissions_off">已关闭 · %1$s</string>

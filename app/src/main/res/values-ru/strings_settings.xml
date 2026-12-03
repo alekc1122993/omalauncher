@@ -44,6 +44,10 @@
     <string name="permissions_folders_remove">убрать</string>
     <string name="permissions_folders_cant_keep">android не дал лаунчеру сохранить доступ к этой папке</string>
     <string name="permissions_folders_no_picker">на этом телефоне нет окна выбора папки</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">все файлы</string>
+    <string name="permissions_all_files_uses">вся память телефона, а не только папки выше · Файлы, агенты и скрипты в linux</string>
     <string name="permissions_note">виджеты и агенты могут пользоваться всем, что здесь включено. переключателями управляет android: включение запрашивает разрешение, а выключение открывает настройки android</string>
     <string name="permissions_on">вкл · %1$s</string>
     <string name="permissions_off">выкл · %1$s</string>

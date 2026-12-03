@@ -25,6 +25,7 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 import dev.omalauncher.net.LocalNetwork
 import dev.omalauncher.R
 import dev.omalauncher.Runtime
+import dev.omalauncher.storage.PhoneStorage
 import dev.omalauncher.system.declares
 import dev.omalauncher.system.hasPermission
 import dev.omalauncher.ui.ActionsRow
@@ -202,6 +203,17 @@ fun PermissionsScreen(
                         !LocalNetwork.missing(context),
                         askLocalNetwork,
                         appDetails,
+                    )
+                } else {
+                    null
+                },
+                if (sdk >= Build.VERSION_CODES.R && context.declares(PhoneStorage.ALL_FILES)) {
+                    Permission(
+                        R.string.permissions_all_files,
+                        stringResource(R.string.permissions_all_files_uses),
+                        PhoneStorage.allFiles(),
+                        turnOn = { PhoneStorage.askAllFiles(context) },
+                        turnOff = appDetails,
                     )
                 } else {
                     null

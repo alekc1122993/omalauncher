@@ -54,6 +54,10 @@
     <string name="permissions_folders_remove">إزالة</string>
     <string name="permissions_folders_cant_keep">لم يسمح android للمشغّل بالاحتفاظ بهذا المجلد</string>
     <string name="permissions_folders_no_picker">اختيار المجلدات غير متوفر على هذا الهاتف</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">كل الملفات</string>
+    <string name="permissions_all_files_uses">ذاكرة الهاتف كلها، لا المجلدات أعلاه فقط · «الملفات»، والوكلاء والنصوص البرمجية في linux</string>
     <string name="permissions_note">يمكن للأدوات والوكلاء استخدام كل ما هو مفعّل هنا. المفاتيح بيد android: التفعيل يطلب الإذن، والإيقاف يفتح إعدادات android الخاصة به</string>
     <!-- %1$s is what uses the permission, like "the prompt bar's mic". -->
     <string name="permissions_on">مفعّل · ⁨%1$s⁩</string>

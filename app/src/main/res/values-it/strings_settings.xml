@@ -43,6 +43,10 @@
     <string name="permissions_folders_remove">rimuovi</string>
     <string name="permissions_folders_cant_keep">android non ha permesso al launcher di tenere quella cartella</string>
     <string name="permissions_folders_no_picker">questo telefono non ha un selettore di cartelle</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">tutti i file</string>
+    <string name="permissions_all_files_uses">tutto lo spazio del telefono, non solo le cartelle qui sopra · File, e agenti e script in linux</string>
     <string name="permissions_note">widget e agenti possono usare tutto ciò che è attivo qui. gli interruttori li gestisce android: attivare chiede l’accesso, disattivare apre le relative impostazioni di android</string>
     <string name="permissions_on">attivo · %1$s</string>
     <string name="permissions_off">non attivo · %1$s</string>

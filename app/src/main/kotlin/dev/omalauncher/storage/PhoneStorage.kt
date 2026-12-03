@@ -1,8 +1,12 @@
 package dev.omalauncher.storage
 
 import android.annotation.SuppressLint
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
 import android.os.Build
 import android.os.Environment
+import android.provider.Settings
 import java.io.File
 
 /**
@@ -16,6 +20,16 @@ object PhoneStorage {
     const val GUEST = "/sdcard"
 
     fun supported(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.R
+
+    /** Android 11's all files: shared storage itself, in place of the folder grants. The foss build asks for it. */
+    const val ALL_FILES = "android.permission.MANAGE_EXTERNAL_STORAGE"
+
+    fun allFiles(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.R && Environment.isExternalStorageManager()
+
+    fun askAllFiles(context: Context) {
+        val intent = Intent(Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION, Uri.parse("package:${context.packageName}"))
+        runCatching { context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+    }
 
     /** The storage itself, /storage/emulated/0 for the phone's owner. */
     val root: File get() = Environment.getExternalStorageDirectory()

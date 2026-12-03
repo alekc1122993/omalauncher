@@ -50,6 +50,10 @@
     <string name="permissions_folders_remove">remove</string>
     <string name="permissions_folders_cant_keep">android didn\'t let the launcher keep that folder</string>
     <string name="permissions_folders_no_picker">this phone has no folder picker</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">all files</string>
+    <string name="permissions_all_files_uses">the phone\'s whole storage, not just the folders above · Files, and agents and scripts in linux</string>
     <string name="permissions_note">widgets and agents can use whatever is on here. android keeps the switches: turn on asks, turn off opens android\'s settings for it</string>
     <!-- %1$s is what uses the permission, like "the prompt bar's mic". -->
     <string name="permissions_on">on · %1$s</string>

@@ -42,6 +42,10 @@
     <string name="permissions_folders_remove">kaldır</string>
     <string name="permissions_folders_cant_keep">android, başlatıcının bu klasörü tutmasına izin vermedi</string>
     <string name="permissions_folders_no_picker">bu telefonda klasör seçici yok</string>
+    <!-- The foss build's "all files" row (PermissionsScreen, src/foss/AndroidManifest.xml): the whole of
+         shared storage, in place of the folder grants. -->
+    <string name="permissions_all_files">tüm dosyalar</string>
+    <string name="permissions_all_files_uses">sadece yukarıdaki klasörler değil, telefonun tüm depolaması · Dosyalar, linux’taki ajanlar ve betikler</string>
     <string name="permissions_note">widget’lar ve ajanlar burada açık olan her şeyi kullanabilir. anahtarlar android’de: açmak izin ister, kapatmak android’in ilgili ayarlarını açar</string>
     <string name="permissions_on">açık · %1$s</string>
     <string name="permissions_off">kapalı · %1$s</string>
