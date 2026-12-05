@@ -18,6 +18,12 @@
     <uses-permission
         android:name="android.permission.MANAGE_EXTERNAL_STORAGE"
         tools:ignore="ScopedStorage" />
+    <!-- Modify system settings: widgets' android.modes and scripts can change the phone's own settings
+         (brightness, rotation), not only read them. Android treats it as special access: the user grants it
+         once on the "modify system settings" screen. -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS"
+        tools:ignore="ProtectedPermissions" />
     <uses-feature
         android:name="android.hardware.telephony"
         android:required="false" />
